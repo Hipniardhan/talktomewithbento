@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio profesional Hifni Ardhan Asykari, Mahasiswa Informatika Universitas Alma Ata." />
+  <title>Hifni Ardhan Asykari - Informatics Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="assets/js/tailwind.config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="min-h-screen font-sans text-slate-100 antialiased selection:bg-cyan-300 selection:text-night">
+  <main class="relative mx-auto flex min-h-screen w-full max-w-2xl items-center justify-center px-5 py-10 sm:px-8">
+    <section id="homePage" class="view is-active w-full">
+      <header class="glass-card mb-5 rounded-3xl p-6 text-center sm:p-8">
+        <div class="mx-auto w-fit rounded-full bg-gradient-to-br from-cyan-300 via-emerald-300 to-teal-500 p-[3px] shadow-cyanGlow">
+          <img
+            class="h-24 w-24 rounded-full border border-night/80 object-cover sm:h-28 sm:w-28"
+            src="https://github.com/Hipniardhan.png"
+            alt="Foto profil Hifni Ardhan Asykari"
+          />
+        </div>
+        <div class="mt-5">
+          <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Hifni Ardhan Asykari</h1>
+          <p class="mt-2 text-sm font-semibold text-cyan-200">@Hipniardhan &bull; Let's build something!</p>
+          <p class="mx-auto mt-4 max-w-md text-sm leading-6 text-slate-300 sm:text-base">
+            Berfokus pada pengembangan web, perancangan sistem, integrasi teknologi, serta pengembangan solusi digital.
+          </p>
+        </div>
+      </header>
+
+      <section class="grid grid-cols-1 gap-3 sm:grid-cols-2" aria-label="Bento portfolio links">
+        <button type="button" data-route="projects" class="glass-card bento-link group flex min-h-28 w-full items-center gap-4 rounded-2xl p-5 text-left focus:outline-none">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-slate-700/80 bg-white/[0.06] text-2xl">&#128187;</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-bold text-white">Tech Projects</span>
+            <span class="mt-1 block text-sm leading-5 text-slate-400">Sistem web, workflow digital, dan produk teknis.</span>
+          </span>
+          <span class="arrow text-xl text-slate-400 transition duration-200">&rarr;</span>
+        </button>
+
+        <button type="button" data-route="research" class="glass-card bento-link group flex min-h-28 w-full items-center gap-4 rounded-2xl p-5 text-left focus:outline-none">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-slate-700/80 bg-white/[0.06] text-2xl">&#128218;</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-bold text-white">Research &amp; Articles</span>
+            <span class="mt-1 block text-sm leading-5 text-slate-400">Publikasi, artikel, dan eksplorasi akademik.</span>
+          </span>
+          <span class="arrow text-xl text-slate-400 transition duration-200">&rarr;</span>
+        </button>
+
+        <article class="glass-card rounded-3xl border-emerald-300/20 bg-gradient-to-br from-emerald-300/12 via-slate-900/60 to-cyan-300/12 p-5 sm:col-span-2 sm:p-6">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-[0.24em] text-emerald-200">Current Status</p>
+              <h2 class="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl">
+                Building scalable web systems &amp; exploring modern tech stacks.
+              </h2>
+            </div>
+            <span class="w-fit rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs font-bold text-cyan-100">Open for Projects</span>
+          </div>
+          <p class="mt-4 max-w-xl text-sm leading-6 text-slate-300">
+            Aktif mengembangkan kemampuan pada full-stack web development, perancangan basis data, integrasi sistem, dan praktik software engineering yang rapi.
+          </p>
+        </article>
+
+        <button type="button" data-route="github" class="glass-card bento-link group flex min-h-28 w-full items-center gap-4 rounded-2xl p-5 text-left focus:outline-none">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-slate-700/80 bg-white/[0.06] text-2xl">&#9889;</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-bold text-white">GitHub Activity</span>
+            <span class="mt-1 block text-sm leading-5 text-slate-400">Repository, eksperimen kode, dan kontribusi.</span>
+          </span>
+          <span class="arrow text-xl text-slate-400 transition duration-200">&rarr;</span>
+        </button>
+
+        <button type="button" data-route="contact" class="glass-card bento-link group flex min-h-28 w-full items-center gap-4 rounded-2xl p-5 text-left focus:outline-none">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-slate-700/80 bg-white/[0.06] text-2xl">&#9993;</span>
+          <span class="min-w-0 flex-1">
+            <span class="block font-bold text-white">Contact &amp; Connect</span>
+            <span class="mt-1 block text-sm leading-5 text-slate-400">Diskusi proyek, kolaborasi, atau networking.</span>
+          </span>
+          <span class="arrow text-xl text-slate-400 transition duration-200">&rarr;</span>
+        </button>
+      </section>
+
+      <footer class="glass-card mt-5 rounded-2xl px-5 py-4">
+        <nav class="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-sm font-semibold text-slate-400" aria-label="Media sosial">
+          <a class="transition hover:text-cyan-200" href="https://github.com/Hipniardhan" target="_blank" rel="noopener">GitHub</a>
+          <a class="transition hover:text-emerald-200" href="https://www.linkedin.com/in/hifni-ardhan-6bb936290" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="transition hover:text-cyan-200" href="https://www.instagram.com/pemosoul/" target="_blank" rel="noopener">Instagram</a>
+          <a class="transition hover:text-emerald-200" href="#" target="_blank" rel="noopener">Portfolio</a>
+        </nav>
+      </footer>
+    </section>
+
+    <section id="detailPage" class="view is-hidden w-full" aria-live="polite">
+      <button
+        type="button"
+        id="backButton"
+        class="mb-4 rounded-full border border-slate-800 bg-slate-900/60 px-4 py-2 text-sm font-bold text-slate-200 backdrop-blur transition hover:-translate-y-0.5 hover:border-cyan-300/60 hover:text-cyan-100 focus:outline-none focus-visible:border-cyan-300"
+      >
+        &larr; Kembali
+      </button>
+      <div id="detailContent" class="glass-card rounded-3xl p-5 sm:p-7"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
